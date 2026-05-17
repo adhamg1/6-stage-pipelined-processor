@@ -1,0 +1,35 @@
+# Quartus generated folders/files
+/db/
+/incremental_db/
+/output_files/
+/greybox_tmp/
+*.qws
+*.sof
+*.pof
+*.jdi
+*.pin
+*.rpt
+*.summary
+*.done
+*.smsg
+*.flow.*
+*.map.*
+*.fit.*
+*.sta.*
+*.asm.*
+
+# ModelSim / simulation generated files
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vcd
+
+# Backup/temp files
+*.bak
+*~
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
